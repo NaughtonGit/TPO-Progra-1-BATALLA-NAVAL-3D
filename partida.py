@@ -552,21 +552,51 @@ def leer_punto(mensaje):
     return (int(coincidencia.group(1)), int(coincidencia.group(2)), int(coincidencia.group(3)))
 
 
-def leer_arma():
+def mostrar_armas(municion=None):
     """
-    pide la letra de un arma del catalogo hasta que sea valida.
+    muestra cada arma del catalogo con su nombre y la letra para elegirla.
+    recibe la municion del jugador (opcional) para mostrar cuanta le queda.
+    """
+    catalogo = armamento.obtener_catalogo()
+    print("Armas disponibles:")
+    for letra in catalogo:
+        linea = "  " + catalogo[letra]["nombre"].ljust(22) + letra
+        if municion is not None and not tiene_municion(municion, letra):
+            linea = linea + "   sin municion"
+        elif municion is not None:
+            linea = linea + "   municion: " + str(municion[letra])
+        print(linea)
+
+
+def tiene_municion(municion, letra):
+    """
+    recibe la municion del jugador (o None si no se controla) y la letra de un arma.
+    retorna True si al jugador le queda municion de esa arma.
+    """
+    return municion is None or municion[letra] != 0
+
+
+def leer_arma(municion=None):
+    """
+    muestra las armas disponibles y pide la letra de una hasta que sea valida.
+    recibe la municion del jugador (opcional): si se indica, no deja elegir
+    un arma sin municion.
     retorna la letra en mayuscula.
     """
-    letras = "".join(armamento.obtener_catalogo())
-    patron = "^[" + letras + "]$"
-    mensaje = "Arma (" + "/".join(letras) + "): "
-    texto = input(mensaje).strip().upper()
+    mostrar_armas(municion)
+    catalogo = armamento.obtener_catalogo()
+    patron = "^[" + "".join(catalogo) + "]$"
+    disponibles = [letra for letra in catalogo if tiene_municion(municion, letra)]
+    mensaje = "Arma (" + "/".join(disponibles) + "): "
 
-    while re.match(patron, texto) is None:
-        print("Arma invalida. Intente de nuevo.")
+    while True:
         texto = input(mensaje).strip().upper()
-
-    return texto
+        if re.match(patron, texto) is None:
+            print("Arma invalida. Intente de nuevo.")
+        elif not tiene_municion(municion, texto):
+            print("No queda municion de " + catalogo[texto]["nombre"] + ". Elija otra arma.")
+        else:
+            return texto
 
 
 def leer_eje(mensaje, ejes):
@@ -768,7 +798,7 @@ def opcion_disparar(estado):
     disparo_hecho = False
 
     while not disparo_hecho:
-        letra = leer_arma()
+        letra = leer_arma(jugador_actual(estado)["municion"])
         if letra == "S":
             eje = leer_eje("Eje del plano (z/x/y): ", ("z", "x", "y"))
             jugada = {"arma": letra, "eje": eje,

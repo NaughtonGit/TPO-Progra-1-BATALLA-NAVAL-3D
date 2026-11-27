@@ -1,0 +1,4095 @@
+{
+  "nombre": "test2",
+  "fecha": "2026-11-27T15:21:25-03:00",
+  "ganador": null,
+  "estado": {
+    "__tipo_python__": "diccionario",
+    "elementos": [
+      [
+        "jugadores",
+        [
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "nombre",
+                "Jugador 1"
+              ],
+              [
+                "tipo",
+                "humano"
+              ],
+              [
+                "cubo",
+                [
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      1,
+                      1,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      3,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      3,
+                      1,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      3,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      3,
+                      1,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "flota",
+                {
+                  "__tipo_python__": "diccionario",
+                  "elementos": [
+                    [
+                      "E1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "E"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    4,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    4,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    5,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    5,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    4,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    4,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    5,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    5,
+                                    4
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    4,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    5,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    4,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    5,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      5,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      4,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      4,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      5,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      5,
+                                      3
+                                    ]
+                                  },
+                                  1
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      4,
+                                      3
+                                    ]
+                                  },
+                                  1
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      5,
+                                      3
+                                    ]
+                                  },
+                                  1
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      4,
+                                      3
+                                    ]
+                                  },
+                                  1
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "P1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "P"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    3,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    4,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    5,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    6,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    7,
+                                    6
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      6,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      7,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      3,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      4,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      5,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "C1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "C"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    5,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    5,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    5,
+                                    5
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    5,
+                                    6
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      5,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      5,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      5,
+                                      5
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      5,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "S1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "S"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    8,
+                                    1
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    8,
+                                    2
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    8,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      8,
+                                      1
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      8,
+                                      2
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      8,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "S2",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "S"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    1,
+                                    5
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    1,
+                                    5
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    1,
+                                    5
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      1,
+                                      5
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      1,
+                                      5
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      1,
+                                      5
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "D1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "D"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    1,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    2,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    3,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      2,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      3,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      1,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "D2",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "D"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    3,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    4,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    5,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      5,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      3,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      4,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "F1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "F"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    7,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    8,
+                                    6
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      7,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      8,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "F2",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "F"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    6,
+                                    1
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    6,
+                                    1
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      6,
+                                      1
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      6,
+                                      1
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "F3",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "F"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    5,
+                                    8
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    5,
+                                    8
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      5,
+                                      8
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      5,
+                                      8
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ],
+              [
+                "municion",
+                {
+                  "__tipo_python__": "diccionario",
+                  "elementos": [
+                    [
+                      "T",
+                      "ilimitada"
+                    ],
+                    [
+                      "R",
+                      1
+                    ],
+                    [
+                      "C",
+                      1
+                    ],
+                    [
+                      "S",
+                      3
+                    ],
+                    [
+                      "L",
+                      2
+                    ],
+                    [
+                      "O",
+                      1
+                    ],
+                    [
+                      "G",
+                      1
+                    ]
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "nombre",
+                "Maquina"
+              ],
+              [
+                "tipo",
+                "maquina"
+              ],
+              [
+                "cubo",
+                [
+                  [
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      3,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      2,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      2,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      2,
+                      2,
+                      4,
+                      2,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      2,
+                      0,
+                      4,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      4,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      4,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      2,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      5,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      1,
+                      1,
+                      1,
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      2,
+                      2,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      1,
+                      0,
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      1,
+                      1,
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  [
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "flota",
+                {
+                  "__tipo_python__": "diccionario",
+                  "elementos": [
+                    [
+                      "E1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "E"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    6,
+                                    5,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    6,
+                                    5,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    6,
+                                    6,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    6,
+                                    6,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    5,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    5,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    6,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    6,
+                                    4
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      6,
+                                      5,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      5,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      6,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      6,
+                                      6,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      5,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      6,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      6,
+                                      5,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      6,
+                                      6,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "P1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "P"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    1,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    1,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    1,
+                                    5
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    1,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    5,
+                                    1,
+                                    7
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      1,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      1,
+                                      5
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      1,
+                                      7
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      1,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      5,
+                                      1,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "C1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "C"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    3,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    4,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    5,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    6,
+                                    4
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    3,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    4,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    5,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    6,
+                                    4
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      6,
+                                      4
+                                    ]
+                                  },
+                                  1
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      4,
+                                      4
+                                    ]
+                                  },
+                                  1
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      5,
+                                      4
+                                    ]
+                                  },
+                                  1
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      3,
+                                      4
+                                    ]
+                                  },
+                                  1
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "S1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "S"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    1,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    2,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    3,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    3,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      1,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      2,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      3,
+                                      3
+                                    ]
+                                  },
+                                  1
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "S2",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "S"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    1,
+                                    6
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    1,
+                                    7
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    1,
+                                    8
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      1,
+                                      6
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      1,
+                                      7
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      1,
+                                      8
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "D1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "D"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    4,
+                                    1
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    3,
+                                    4,
+                                    1
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    4,
+                                    4,
+                                    1
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      4,
+                                      4,
+                                      1
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      4,
+                                      1
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      3,
+                                      4,
+                                      1
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "D2",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "D"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    6,
+                                    7
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    7,
+                                    7
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    8,
+                                    7
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      6,
+                                      7
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      7,
+                                      7
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      8,
+                                      7
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "F1",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "F"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    1,
+                                    5,
+                                    8
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    2,
+                                    5,
+                                    8
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      2,
+                                      5,
+                                      8
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      1,
+                                      5,
+                                      8
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "F2",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "F"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    2,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    8,
+                                    2,
+                                    3
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      2,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      8,
+                                      2,
+                                      3
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "F3",
+                      {
+                        "__tipo_python__": "diccionario",
+                        "elementos": [
+                          [
+                            "tipo",
+                            "F"
+                          ],
+                          [
+                            "celdas",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": [
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    8,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "__tipo_python__": "tupla",
+                                  "elementos": [
+                                    7,
+                                    8,
+                                    5
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "impactos",
+                            {
+                              "__tipo_python__": "conjunto",
+                              "elementos": []
+                            }
+                          ],
+                          [
+                            "danio",
+                            {
+                              "__tipo_python__": "diccionario",
+                              "elementos": [
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      8,
+                                      4
+                                    ]
+                                  },
+                                  0
+                                ],
+                                [
+                                  {
+                                    "__tipo_python__": "tupla",
+                                    "elementos": [
+                                      7,
+                                      8,
+                                      5
+                                    ]
+                                  },
+                                  0
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ],
+              [
+                "municion",
+                {
+                  "__tipo_python__": "diccionario",
+                  "elementos": [
+                    [
+                      "T",
+                      "ilimitada"
+                    ],
+                    [
+                      "R",
+                      3
+                    ],
+                    [
+                      "C",
+                      2
+                    ],
+                    [
+                      "S",
+                      4
+                    ],
+                    [
+                      "L",
+                      2
+                    ],
+                    [
+                      "O",
+                      1
+                    ],
+                    [
+                      "G",
+                      1
+                    ]
+                  ]
+                }
+              ],
+              [
+                "dificultad",
+                "dificil"
+              ]
+            ]
+          }
+        ]
+      ],
+      [
+        "actual",
+        0
+      ],
+      [
+        "turno",
+        21
+      ],
+      [
+        "registro",
+        [
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                1
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Misil de racimo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                2
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                3
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Carga de profundidad"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                4
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                5
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                6
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                7
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                8
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                9
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                10
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                11
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Misil de racimo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                12
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                13
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                14
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "agua"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                15
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                16
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                17
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "hundido"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                18
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                19
+              ],
+              [
+                "jugador",
+                "Jugador 1"
+              ],
+              [
+                "accion",
+                "Sonar"
+              ],
+              [
+                "resultado",
+                "sonar"
+              ]
+            ]
+          },
+          {
+            "__tipo_python__": "diccionario",
+            "elementos": [
+              [
+                "turno",
+                20
+              ],
+              [
+                "jugador",
+                "Maquina"
+              ],
+              [
+                "accion",
+                "Torpedo"
+              ],
+              [
+                "resultado",
+                "impacto"
+              ]
+            ]
+          }
+        ]
+      ],
+      [
+        "ultimo_disparo",
+        {
+          "__tipo_python__": "diccionario",
+          "elementos": [
+            [
+              "jugador",
+              "Maquina"
+            ],
+            [
+              "arma",
+              "T"
+            ],
+            [
+              "objetivo",
+              {
+                "__tipo_python__": "tupla",
+                "elementos": [
+                  4,
+                  4,
+                  3
+                ]
+              }
+            ],
+            [
+              "resultado",
+              "impacto"
+            ],
+            [
+              "impactos_totales",
+              1
+            ],
+            [
+              "naves_impactadas",
+              [
+                "Estacion orbital"
+              ]
+            ],
+            [
+              "naves_hundidas",
+              []
+            ],
+            [
+              "celdas_afectadas",
+              [
+                {
+                  "__tipo_python__": "diccionario",
+                  "elementos": [
+                    [
+                      "punto",
+                      {
+                        "__tipo_python__": "tupla",
+                        "elementos": [
+                          4,
+                          4,
+                          3
+                        ]
+                      }
+                    ],
+                    [
+                      "resultado",
+                      "impacto"
+                    ],
+                    [
+                      "nave",
+                      "Estacion orbital"
+                    ],
+                    [
+                      "id_nave",
+                      "E1"
+                    ],
+                    [
+                      "tipo_nave",
+                      "E"
+                    ],
+                    [
+                      "impactos",
+                      4
+                    ],
+                    [
+                      "celdas",
+                      8
+                    ]
+                  ]
+                }
+              ]
+            ],
+            [
+              "nave",
+              "Estacion orbital"
+            ],
+            [
+              "impactos",
+              4
+            ],
+            [
+              "celdas",
+              8
+            ]
+          ]
+        }
+      ]
+    ]
+  }
+}

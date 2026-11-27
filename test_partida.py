@@ -35,6 +35,45 @@ def test_leer_opcion_reintenta_si_es_invalida(monkeypatch):
     assert partida.leer_opcion(partida.MENU_PRINCIPAL) == "2"
 
 
+def test_leer_arma_muestra_nombre_letra_y_municion(monkeypatch, capsys):
+    simular_teclado(monkeypatch, ["X", "s"])
+    municion = {"T": "ilimitada", "R": 3, "C": 2, "S": 1, "L": 2, "O": 1, "G": 0}
+
+    assert partida.leer_arma(municion) == "S"
+
+    salida = capsys.readouterr().out
+    assert "Sonar" in salida
+    assert "Torpedo guiado" in salida
+    assert "municion: ilimitada" in salida
+    assert "Arma invalida" in salida
+
+
+def test_leer_arma_no_deja_elegir_un_arma_sin_municion(monkeypatch, capsys):
+    simular_teclado(monkeypatch, ["G", "T"])
+    municion = {"T": "ilimitada", "R": 3, "C": 2, "S": 4, "L": 2, "O": 1, "G": 0}
+
+    assert partida.leer_arma(municion) == "T"
+
+    salida = capsys.readouterr().out
+    assert "No queda municion de Torpedo guiado" in salida
+    assert "sin municion" in salida
+
+
+def test_leer_arma_solo_ofrece_las_letras_con_municion(monkeypatch):
+    mensajes = []
+
+    def responder(mensaje):
+        mensajes.append(mensaje)
+        return "T"
+
+    monkeypatch.setattr("builtins.input", responder)
+    municion = {"T": "ilimitada", "R": 0, "C": 2, "S": 0, "L": 2, "O": 1, "G": 1}
+
+    partida.leer_arma(municion)
+
+    assert mensajes == ["Arma (T/C/L/O/G): "]
+
+
 def test_leer_tramo(monkeypatch):
     simular_teclado(monkeypatch, ["3,5,4-3,5,5"])
     assert partida.leer_tramo() == ((3, 5, 4), (3, 5, 5))
