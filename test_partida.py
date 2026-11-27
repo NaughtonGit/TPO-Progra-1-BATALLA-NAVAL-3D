@@ -5,6 +5,7 @@ import pytest
 import tablero
 import flota
 import partida
+import registro
 from errores import (
     ConfiguracionInvalida,
     JugadaInvalida,
@@ -108,12 +109,22 @@ def test_dibujar_estado(capsys):
     assert "N" not in salida.replace("Referencias: ~ agua   N nave", "")
 
 
-def test_continuar_y_salir():
+def usar_carpeta_vacia(monkeypatch, tmp_path):
+    """
+    hace que el registro use una carpeta temporal vacia en vez de datos/partidas,
+    asi las partidas guardadas de verdad no cambian el resultado del test.
+    """
+    monkeypatch.setattr(registro, "DIRECTORIO_PARTIDAS", tmp_path / "partidas")
+
+
+def test_continuar_y_salir(monkeypatch, tmp_path):
+    usar_carpeta_vacia(monkeypatch, tmp_path)
     assert partida.continuar_partida() == True
     assert partida.salir() == False
 
 
-def test_menu_principal_termina_al_salir(monkeypatch):
+def test_menu_principal_termina_al_salir(monkeypatch, tmp_path):
+    usar_carpeta_vacia(monkeypatch, tmp_path)
     simular_teclado(monkeypatch, ["7", "4", "5"])
     partida.menu_principal()
     

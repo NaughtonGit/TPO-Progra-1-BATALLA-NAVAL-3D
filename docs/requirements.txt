@@ -1,0 +1,3 @@
+# El juego usa solo la biblioteca estandar de Python.
+# pytest se necesita unicamente para correr las pruebas.
+pytest>=7.0

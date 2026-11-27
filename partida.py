@@ -964,8 +964,7 @@ def partida_maquina_vs_maquina():
         leer_dificultad("Maquina 1"),
         leer_dificultad("Maquina 2"),
     ]
-    jugar(nueva_partida_maquina_vs_maquina(configuracion, dificultades),
-          confirmar_inicio=False)
+    jugar(nueva_partida_maquina_vs_maquina(configuracion, dificultades))
     return True
 
 

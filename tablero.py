@@ -140,7 +140,9 @@ def crear_plano_z(cubo, z, mostrar_naves=False):
                 simbolo = "N"
             else:
                 simbolo = SIMBOLOS[celda]
-            dibujo = dibujo + simbolo + " "
+            # La celda ocupa 3 caracteres, igual que su encabezado ("x1 "),
+            # asi el simbolo queda justo debajo del numero de su columna.
+            dibujo = dibujo + " " + simbolo + " "
 
         dibujo = dibujo + "\n"
 
@@ -222,7 +224,9 @@ def crear_plano_x(cubo, x, mostrar_naves=False):
                 simbolo = "N"
             else:
                 simbolo = SIMBOLOS[celda]
-            dibujo = dibujo + simbolo + " "
+            # La celda ocupa 3 caracteres, igual que su encabezado ("x1 "),
+            # asi el simbolo queda justo debajo del numero de su columna.
+            dibujo = dibujo + " " + simbolo + " "
 
         dibujo = dibujo + "\n"
 
@@ -255,7 +259,9 @@ def crear_plano_y(cubo, y, mostrar_naves=False):
                 simbolo = "N"
             else:
                 simbolo = SIMBOLOS[celda]
-            dibujo = dibujo + simbolo + " "
+            # La celda ocupa 3 caracteres, igual que su encabezado ("x1 "),
+            # asi el simbolo queda justo debajo del numero de su columna.
+            dibujo = dibujo + " " + simbolo + " "
 
         dibujo = dibujo + "\n"
 
